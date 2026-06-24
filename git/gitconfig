@@ -1,0 +1,43 @@
+# ~/.dotfiles/git/gitconfig
+# Configure: git config --global user.name "Seu Nome"
+#             git config --global user.email "seu@email.com"
+
+[user]
+    name  = themistrinel
+    email = abissaldev@gmail.com
+
+[core]
+    editor     = nvim
+    autocrlf   = input
+    whitespace = trailing-space,space-before-tab
+    pager      = less -FX
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = false
+
+[push]
+    default = current
+
+[merge]
+    tool = vimdiff
+
+[diff]
+    tool = vimdiff
+
+[color]
+    ui = auto
+
+[alias]
+    st  = status -sb
+    co  = checkout
+    br  = branch
+    lg  = log --oneline --graph --decorate --all
+    undo = reset HEAD~1 --mixed
+    amend = commit --amend --no-edit
+    aliases = config --get-regexp alias
+
+[credential]
+    helper = store
